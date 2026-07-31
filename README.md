@@ -4,7 +4,7 @@
 # tezr <img src="man/figures/logo.png" align="right" height="139" alt="" />
 
 <!-- badges: start -->
-
+[![Status at rOpenSci Software Peer Review](https://badges.ropensci.org/774_status.svg)](https://github.com/ropensci/software-review/issues/774)
 [![R-CMD-check](https://github.com/emraher/tezr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/emraher/tezr/actions/workflows/R-CMD-check.yaml)
 [![pkgcheck](https://github.com/emraher/tezr/actions/workflows/pkgcheck.yaml/badge.svg)](https://github.com/emraher/tezr/actions/workflows/pkgcheck.yaml)
 [![Codecov test
